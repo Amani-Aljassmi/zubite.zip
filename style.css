@@ -1,0 +1,32 @@
+/* Hero Section */
+.hero {
+  background: url('../img/hero-bg.jpg') center center/cover no-repeat;
+  min-height: 100vh;
+  position: relative;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Cards Hover */
+.card:hover {
+  transform: translateY(-5px);
+  transition: all 0.3s ease;
+}
+
+/* Navbar */
+.navbar-brand {
+  font-size: 1.6rem;
+}
+
+/* Footer */
+footer a:hover {
+  color: #ffc107;
+}
